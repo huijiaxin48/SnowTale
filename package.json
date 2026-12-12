@@ -34,3 +34,5 @@
   ],
   "license": "MIT"
 }
+chmod +x make-app.sh
+&& ./make-app.sh
